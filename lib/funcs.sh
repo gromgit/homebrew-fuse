@@ -23,32 +23,37 @@ msg_prefix=""
 
 # fatal: Report fatal error
 # USAGE: fatal <msg> ...
-fatal() {
+fatal()
+{
   echo "${Tty_red}${msg_prefix}FATAL ERROR:${Tty_reset} $*" >&2
   exit 1
 }
 
 # error: Report error
 # USAGE: error <msg> ...
-error() {
+error()
+{
   echo "${Tty_red}${msg_prefix}ERROR:${Tty_reset} $*" >&2
 }
 
 # warn: Report warning
 # USAGE: warn <msg> ...
-warn() {
+warn()
+{
   echo "${Tty_blue}${msg_prefix}Warning:${Tty_reset} $*" >&2
 }
 
 # info: Informational message
 # USAGE: info <msg> ...
-info() {
+info()
+{
   echo "${Tty_green}${msg_prefix}Info:${Tty_reset} $*" >&2
 }
 
 # need_progs: Checks for command dependencies
 # USAGE: need_progs <cmd> ...
-need_progs() {
+need_progs()
+{
   local missing=()
   local i
   for i in "$@"
@@ -63,14 +68,16 @@ need_progs() {
 
 # cmd: Show command being run
 # USAGE: cmd <cmd> ...
-cmd() {
+cmd()
+{
   echo "${Tty_cyan}>>> $*${Tty_reset}" >&2
   command "$@"
 }
 
 # git_in: Run Git command in repo
 # USAGE: git_in <repo> <cmd> ...
-git_in() {
+git_in()
+{
   local repo=$1
   shift
   pushd "${repo}" >/dev/null || fatal "Can't cd to '${repo}'"
