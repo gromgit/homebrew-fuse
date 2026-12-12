@@ -10,8 +10,10 @@ class RcloneMac < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/gromgit/fuse"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "dda7622b0941f811cd4e50f12a30ddfea67a9124043ff6564f574e1ad1412279"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "ace27f19dd0d9c38e6ab115cacafd448d3dc0c2d07b1c097e7b328f0f79508a9"
+    manifest_sha256 "e52d38c269f4561e852a73c73e39c7123db16ed1197261bcc4453e8f7f5bf431"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "57c195186206719aa542c094665c3ef1ca5240fbdf08ce87aa724171727e2d18"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c7e668953783d00bca199cea48a57388d93ecc0a43da6690df7533ee821a1fc3"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c5617f2ac8f6ec84dd9bbbe0000ebea6214365049bcdf55be136557427c988e4"
   end
 
   depends_on "go" => :build
