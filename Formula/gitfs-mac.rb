@@ -5,8 +5,8 @@ class GitfsMac < Formula
 
   desc "Version controlled file system"
   homepage "https://www.presslabs.com/gitfs"
-  url "https://github.com/vtemian/gitfs/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "75835c6e4cad400c06e86ecb2efedfa7a8ffe5c5939c4e70040f6e861b4e85d3"
+  url "https://github.com/vtemian/gitfs/archive/refs/tags/v2.3.0.tar.gz"
+  sha256 "f9de6aa0599a29ea5cc304e063bac945ed7fba81e9e6060ea528f8703ba8760d"
   license "Apache-2.0"
   head "https://github.com/vtemian/gitfs.git", branch: "main"
 
