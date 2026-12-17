@@ -4,8 +4,8 @@ class Ntfs3gMac < Formula
   desc "Read-write NTFS driver for FUSE"
   homepage "https://www.tuxera.com/community/open-source-ntfs-3g/"
   # tuxera.com returns 403 to CI runners, so use the GitHub tag tarball instead
-  url "https://github.com/tuxera/ntfs-3g/archive/refs/tags/2026.9.28.tar.gz"
-  sha256 "8a75293f07bf40df5701d296de32a4cb0e46d6ae135abb4f41b438df9868a390"
+  url "https://github.com/tuxera/ntfs-3g/archive/refs/tags/2026.12.17.tar.gz"
+  sha256 "ef5265214fb71bcd3afebc03f6b2da613431d15c6500c3135a2dcf45591e026a"
   license all_of: ["GPL-2.0-or-later", "LGPL-2.0-or-later"]
 
   livecheck do
