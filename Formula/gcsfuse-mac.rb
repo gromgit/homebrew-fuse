@@ -15,10 +15,10 @@ class GcsfuseMac < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/gromgit/fuse"
-    manifest_sha256 "32632664aee1b647b8ee1468afefb6c91352bfd6017b15d147727a8f54da099a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d9761f39e48a7e3c3cf23dff07ec6be23096156e47af98ab83933789834806fd"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4a131214495c8e720abbb01f9e33b484567ba2de4fd3d9e522eff79a3fab9e95"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "bde36246f7fa261957de97097a61b7c0d88cfed6fdf4cf835b0f3b6833129131"
+    manifest_sha256 "364fac73f88c95c52f1ec4d6d8ac96bc3c45ccf96ba645240356da3ae3a37f43"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "428196010ceeaddcfe36cddb5aa0510110a09a95bd4934d9b907cf83cb106f49"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5b8e381d7fa1a9d6bcfa3529aaecaf80b2990acd17753fde030c308231f5267f"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "cc285b3027c03763249b947ae8cd413b41baf79f5d113459a335325d58cfad67"
   end
 
   depends_on "go" => :build
