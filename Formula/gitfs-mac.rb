@@ -23,6 +23,8 @@ class GitfsMac < Formula
 
   uses_from_macos "libffi"
 
+  deprecate! date: "2026-12-22", because: "it now builds as an FSKit app extension"
+
   resource "atomiclong" do
     url "https://files.pythonhosted.org/packages/86/8c/70aea8215c6ab990f2d91e7ec171787a41b7fbc83df32a067ba5d7f3324f/atomiclong-0.1.1.tar.gz"
     sha256 "cb1378c4cd676d6f243641c50e277504abf45f70f1ea76e446efcdbb69624bbe"
@@ -69,9 +71,7 @@ class GitfsMac < Formula
 
   def caveats
     <<~EOS
-      gitfs clones repos in /var/lib/gitfs. You can either create it with
-      sudo mkdir -m 1777 /var/lib/gitfs or use another folder with the
-      repo_path argument.
+      See https://github.com/vtemian/gitfs#install for new install instructions.
     EOS
   end
 
