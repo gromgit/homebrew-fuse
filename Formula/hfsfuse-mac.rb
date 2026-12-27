@@ -3,8 +3,8 @@ require_relative "../require/macfuse"
 class HfsfuseMac < Formula
   desc "FUSE driver for HFS+ filesystems (read-only)"
   homepage "https://github.com/0x09/hfsfuse"
-  url "https://github.com/0x09/hfsfuse/releases/download/0.479/hfsfuse-0.479.tar.gz"
-  sha256 "76ef636b7efd5014983b4da7f9e3651b6726ed828c8ad9ad2ca0bbd65f8a6550"
+  url "https://github.com/0x09/hfsfuse/releases/download/0.485/hfsfuse-0.485.tar.gz"
+  sha256 "1a6317e5a8b3d99e734afacaecedfaaba5277f86d170e41adae9603903c4ed38"
   license all_of: ["BSD-2-Clause", "MIT"]
   head "https://github.com/0x09/hfsfuse.git", branch: "master"
 
