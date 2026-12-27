@@ -16,14 +16,14 @@ class GitfsMac < Formula
     sha256 cellar: :any, arm64_sonoma:  "903d6859b1d8cb7d0fa54ee4294e6bd3c57d796495b4850ba4cb50b6c5bf7d63"
   end
 
+  deprecate! date: "2026-12-22", because: "now builds as an FSKit app extension"
+
   depends_on "libgit2"
   depends_on MacfuseRequirement
   depends_on :macos
   depends_on "python@3.13"
 
   uses_from_macos "libffi"
-
-  deprecate! date: "2026-12-22", because: "it now builds as an FSKit app extension"
 
   resource "atomiclong" do
     url "https://files.pythonhosted.org/packages/86/8c/70aea8215c6ab990f2d91e7ec171787a41b7fbc83df32a067ba5d7f3324f/atomiclong-0.1.1.tar.gz"
