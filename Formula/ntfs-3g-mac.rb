@@ -16,8 +16,10 @@ class Ntfs3gMac < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/gromgit/fuse"
-    sha256 cellar: :any, arm64_tahoe:   "37097f18fb495b6d1d12fe7a000b8857adfba7947332bc5468027d41ac84b4c6"
-    sha256 cellar: :any, arm64_sequoia: "e619abaf184a287e2e2e76ed81450fc1c10b4ca782243b60bdd11c874d8ba640"
+    manifest_sha256 "13fee18c5a4cd2549556393bd491bd851a46b7d257fd7a89b4f8bede25056f22"
+    sha256 cellar: :any, arm64_golden_gate: "f368af9ed75e0971740c426d26e91a88874cc412a9ef5ad2d3230b001abeeb42"
+    sha256 cellar: :any, arm64_tahoe:       "23bb2044edefa34bcf1eed6e2d840f9b2510bb2a6cf932c027711fbb6d9f88cc"
+    sha256 cellar: :any, arm64_sequoia:     "37b80dafc8e8f500e1fb7c888d77612e0391af504302b17b9e68acbdc187232e"
   end
 
   depends_on "autoconf" => :build
